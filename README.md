@@ -15,6 +15,8 @@ ________________________________________<br>
 • Copper straight-through and Serial DCE/DTE cables<br>
 ________________________________________<br>
 # Network Topology Diagram
+<img width="777" height="505" alt="image" src="https://github.com/user-attachments/assets/30673abb-5b55-42cc-85bb-0c636f062107" />
+
 (Insert your Packet Tracer screenshot showing R1–R2–R3 in series and PCs connected to edge routers.)<br>
 ________________________________________<br>
 # Addressing Table
@@ -66,6 +68,13 @@ ________________________________________<br>
 • Trace route confirms correct path through routers R1–R2–R3.<br>
 ________________________________________
 # Output (Attach Screenshots)
+<img width="870" height="915" alt="image" src="https://github.com/user-attachments/assets/2da328a5-ec4b-4006-8290-2610a6e0b0a3" />
+<img width="692" height="887" alt="image" src="https://github.com/user-attachments/assets/1901c107-62cb-42ab-a23a-758ec742d23e" />
+<img width="507" height="235" alt="image" src="https://github.com/user-attachments/assets/589a39d7-b3a6-4703-b186-3b2e55f5be5c" />
+<img width="516" height="235" alt="image" src="https://github.com/user-attachments/assets/4f4fe4e7-0a1e-4c64-89aa-0c8b46128139" />
+
+
+
 • ipconfig /all and ipv6config /all output for both PCs.<br>
 • Ping results for IPv4 and IPv6.<br>
 • Traceroute results showing intermediate hops.<br>
